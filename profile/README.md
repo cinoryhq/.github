@@ -37,4 +37,4 @@ https://cinory.app
 
 Simple. Fast. Focused.
 
-Cinory is designed to be a companion — not a distraction — for people who love movies and TV shows.
+Cinory is designed to be a companion, not a distraction, for people who love movies and TV shows.
