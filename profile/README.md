@@ -2,7 +2,7 @@
 
 A modern way to organize movies and TV shows.
 
-Track what you watch, manage your favorites, and stay on top of your progress — all in a fast, clean, and premium experience.
+Track what you watch, manage your favorites, and stay on top of your progress, all in a fast, clean, and premium experience.
 
 ---
 
